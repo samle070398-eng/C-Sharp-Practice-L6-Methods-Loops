@@ -1,0 +1,15 @@
+D:\UNITY\CoderSchool\Module 2\Lesson 6\Methods & Loops_Q1_Methods\Methods & Loops_Q1_Methods\bin\Debug\net8.0\Methods & Loops_Q1_Methods.exe
+D:\UNITY\CoderSchool\Module 2\Lesson 6\Methods & Loops_Q1_Methods\Methods & Loops_Q1_Methods\bin\Debug\net8.0\Methods & Loops_Q1_Methods.deps.json
+D:\UNITY\CoderSchool\Module 2\Lesson 6\Methods & Loops_Q1_Methods\Methods & Loops_Q1_Methods\bin\Debug\net8.0\Methods & Loops_Q1_Methods.runtimeconfig.json
+D:\UNITY\CoderSchool\Module 2\Lesson 6\Methods & Loops_Q1_Methods\Methods & Loops_Q1_Methods\bin\Debug\net8.0\Methods & Loops_Q1_Methods.dll
+D:\UNITY\CoderSchool\Module 2\Lesson 6\Methods & Loops_Q1_Methods\Methods & Loops_Q1_Methods\bin\Debug\net8.0\Methods & Loops_Q1_Methods.pdb
+D:\UNITY\CoderSchool\Module 2\Lesson 6\Methods & Loops_Q1_Methods\Methods & Loops_Q1_Methods\obj\Debug\net8.0\Methods & Loops_Q1_Methods.GeneratedMSBuildEditorConfig.editorconfig
+D:\UNITY\CoderSchool\Module 2\Lesson 6\Methods & Loops_Q1_Methods\Methods & Loops_Q1_Methods\obj\Debug\net8.0\Methods & Loops_Q1_Methods.AssemblyInfoInputs.cache
+D:\UNITY\CoderSchool\Module 2\Lesson 6\Methods & Loops_Q1_Methods\Methods & Loops_Q1_Methods\obj\Debug\net8.0\Methods & Loops_Q1_Methods.AssemblyInfo.cs
+D:\UNITY\CoderSchool\Module 2\Lesson 6\Methods & Loops_Q1_Methods\Methods & Loops_Q1_Methods\obj\Debug\net8.0\Methods & Loops_Q1_Methods.csproj.CoreCompileInputs.cache
+D:\UNITY\CoderSchool\Module 2\Lesson 6\Methods & Loops_Q1_Methods\Methods & Loops_Q1_Methods\obj\Debug\net8.0\Methods & Loops_Q1_Methods.sourcelink.json
+D:\UNITY\CoderSchool\Module 2\Lesson 6\Methods & Loops_Q1_Methods\Methods & Loops_Q1_Methods\obj\Debug\net8.0\Methods & Loops_Q1_Methods.dll
+D:\UNITY\CoderSchool\Module 2\Lesson 6\Methods & Loops_Q1_Methods\Methods & Loops_Q1_Methods\obj\Debug\net8.0\refint\Methods & Loops_Q1_Methods.dll
+D:\UNITY\CoderSchool\Module 2\Lesson 6\Methods & Loops_Q1_Methods\Methods & Loops_Q1_Methods\obj\Debug\net8.0\Methods & Loops_Q1_Methods.pdb
+D:\UNITY\CoderSchool\Module 2\Lesson 6\Methods & Loops_Q1_Methods\Methods & Loops_Q1_Methods\obj\Debug\net8.0\Methods & Loops_Q1_Methods.genruntimeconfig.cache
+D:\UNITY\CoderSchool\Module 2\Lesson 6\Methods & Loops_Q1_Methods\Methods & Loops_Q1_Methods\obj\Debug\net8.0\ref\Methods & Loops_Q1_Methods.dll

@@ -1,0 +1,15 @@
+D:\UNITY\CoderSchool\Module 2\Lesson 6\Methods & Loops_Q2_While_Loops\Methods & Loops_Q2_While_Loops\bin\Debug\net8.0\Methods & Loops_Q2_While_Loops.exe
+D:\UNITY\CoderSchool\Module 2\Lesson 6\Methods & Loops_Q2_While_Loops\Methods & Loops_Q2_While_Loops\bin\Debug\net8.0\Methods & Loops_Q2_While_Loops.deps.json
+D:\UNITY\CoderSchool\Module 2\Lesson 6\Methods & Loops_Q2_While_Loops\Methods & Loops_Q2_While_Loops\bin\Debug\net8.0\Methods & Loops_Q2_While_Loops.runtimeconfig.json
+D:\UNITY\CoderSchool\Module 2\Lesson 6\Methods & Loops_Q2_While_Loops\Methods & Loops_Q2_While_Loops\bin\Debug\net8.0\Methods & Loops_Q2_While_Loops.dll
+D:\UNITY\CoderSchool\Module 2\Lesson 6\Methods & Loops_Q2_While_Loops\Methods & Loops_Q2_While_Loops\bin\Debug\net8.0\Methods & Loops_Q2_While_Loops.pdb
+D:\UNITY\CoderSchool\Module 2\Lesson 6\Methods & Loops_Q2_While_Loops\Methods & Loops_Q2_While_Loops\obj\Debug\net8.0\Methods & Loops_Q2_While_Loops.GeneratedMSBuildEditorConfig.editorconfig
+D:\UNITY\CoderSchool\Module 2\Lesson 6\Methods & Loops_Q2_While_Loops\Methods & Loops_Q2_While_Loops\obj\Debug\net8.0\Methods & Loops_Q2_While_Loops.AssemblyInfoInputs.cache
+D:\UNITY\CoderSchool\Module 2\Lesson 6\Methods & Loops_Q2_While_Loops\Methods & Loops_Q2_While_Loops\obj\Debug\net8.0\Methods & Loops_Q2_While_Loops.AssemblyInfo.cs
+D:\UNITY\CoderSchool\Module 2\Lesson 6\Methods & Loops_Q2_While_Loops\Methods & Loops_Q2_While_Loops\obj\Debug\net8.0\Methods & Loops_Q2_While_Loops.csproj.CoreCompileInputs.cache
+D:\UNITY\CoderSchool\Module 2\Lesson 6\Methods & Loops_Q2_While_Loops\Methods & Loops_Q2_While_Loops\obj\Debug\net8.0\Methods & Loops_Q2_While_Loops.sourcelink.json
+D:\UNITY\CoderSchool\Module 2\Lesson 6\Methods & Loops_Q2_While_Loops\Methods & Loops_Q2_While_Loops\obj\Debug\net8.0\Methods & Loops_Q2_While_Loops.dll
+D:\UNITY\CoderSchool\Module 2\Lesson 6\Methods & Loops_Q2_While_Loops\Methods & Loops_Q2_While_Loops\obj\Debug\net8.0\refint\Methods & Loops_Q2_While_Loops.dll
+D:\UNITY\CoderSchool\Module 2\Lesson 6\Methods & Loops_Q2_While_Loops\Methods & Loops_Q2_While_Loops\obj\Debug\net8.0\Methods & Loops_Q2_While_Loops.pdb
+D:\UNITY\CoderSchool\Module 2\Lesson 6\Methods & Loops_Q2_While_Loops\Methods & Loops_Q2_While_Loops\obj\Debug\net8.0\Methods & Loops_Q2_While_Loops.genruntimeconfig.cache
+D:\UNITY\CoderSchool\Module 2\Lesson 6\Methods & Loops_Q2_While_Loops\Methods & Loops_Q2_While_Loops\obj\Debug\net8.0\ref\Methods & Loops_Q2_While_Loops.dll
